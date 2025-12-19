@@ -1,0 +1,30 @@
+{
+  "name": "mcp-notifications",
+  "version": "1.0.0",
+  "description": "MCP server for showing macOS notifications",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "bin": {
+    "mcp-notifications": "./build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "notifications",
+    "macos"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "node-notifier": "^10.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/node-notifier": "^8.0.5",
+    "typescript": "^5.7.2"
+  }
+}
